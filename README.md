@@ -1,5 +1,5 @@
 <h1 align="center">
-  <img src="./assets/desktop.svg" width="100%" alt="Hi, I'm Elias. A retro desktop with my profile and a pixel-art Viennese tram.">
+  <img src="./assets/desktop.png" width="100%" alt="Hi, I'm Elias. A retro Mac desktop with a Viennese tram at sunset.">
 </h1>
 
 I'm a master's student in medical informatics at MedUni Wien and TU Wien. I build software for exploring biomedical signals and for everyday things like finding the last tram home. I also photograph food and places.
