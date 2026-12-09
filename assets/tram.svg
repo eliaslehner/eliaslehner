@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="28" height="24" viewBox="0 0 28 24" role="img" aria-labelledby="title desc">
+<title id="title"></title>
+<desc id="desc"></desc>
+<path d="M9 1h9v1h-2L13 5h10l2 3v13h-3v2h-3v-2H7v2H4v-3H2V8l3-3h6l3-3H9z" fill="#28232c" /><rect x="5" y="7" width="17" height="11" fill="#efdfb9" /><rect x="5" y="10" width="7" height="5" fill="#699296" /><rect x="14" y="10" width="7" height="5" fill="#699296" /><rect x="5" y="16" width="17" height="4" fill="#be544d" /><rect x="6" y="17" width="3" height="1" fill="#ffedb3" /><rect x="18" y="17" width="3" height="1" fill="#ffedb3" />
+</svg>
